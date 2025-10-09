@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MFO.InventoryService.Application\MFO.InventoryService.Application.csproj" />
+    <ProjectReference Include="..\MFO.InventoryService.Domain\MFO.InventoryService.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,6 @@
+@MFO.InventoryService.API_HostAddress = http://localhost:5147
+
+GET {{MFO.InventoryService.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
